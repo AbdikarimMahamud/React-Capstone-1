@@ -15,6 +15,9 @@ const MovieCard = ({movie:{title,vote_average,poster_path,release_date,original_
         {vote_average? <p>{(vote_average).toFixed(1)}</p>:"N/A"}
         </div>
         <span className='text-white'>●</span>
+        <div className="lang">{original_language}</div>
+        <span className='text-white'>●</span>
+        <span className="year">{release_date? release_date.split("-")[0]:"N/A"}</span>
     </div>
 </div>
     </div>
