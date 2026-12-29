@@ -68,24 +68,22 @@ React.useEffect(()=>{
           <h1 className='text-[2.2rem] text-center w-[32rem]'>Stream a wide library of <span className='text-gradient'>movies</span> and <span className='text-redd'>tv-shows</span> at <span className='reflex'>your</span> disposal</h1>
           <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm}/>
         </header>
-        <section className="all-movies mt-8">
-       {isLoading ? (
-  <h1 className="text-white loading text-4xl text-center">
-    Loading
-  </h1>
-  
-
-  
-) : errorMessage ? (
-  <p className="text-amber-50">
-    Error fetching the data: {errorMessage}
-  </p>
-) : movieList.map(movie => (
-  <p key={movie.id} className="text-white">
-    {movie.title}
-  </p>
-))}
+<section className="all-movies mt-8">
+  {isLoading ? (
+    <h1 className="text-white text-center">Loading</h1>
+  ) : errorMessage ? (
+    <p className="text-amber-50">{errorMessage}</p>
+  ) : (
+    <ul>
+      {movieList.map(movie => (
+        <li key={movie.id} className="text-white">
+          {movie.title}
+        </li>
+      ))}
+    </ul>
+  )}
 </section>
+
        
       </div>
     </main>

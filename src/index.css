@@ -216,7 +216,7 @@ margin-left: 10px;
   height:100%;
   display:flex;
   border-radius: 20px;
-  animation: on-boarding 2s ease-in forwards;
+  animation: on-boarding 2s ease-in infinite;
 }
 
 @keyframes on-boarding{
