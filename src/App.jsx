@@ -4,7 +4,7 @@ import './App.css'
 import Search from './Components/Search';
 
 function App() {
-  const [searchTerm,setSearchTerm]=React.useState()
+  const [searchTerm,setSearchTerm]=React.useState("The office")
 
   return (
 

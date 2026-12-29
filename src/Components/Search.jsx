@@ -1,7 +1,7 @@
 import React from 'react'
 
-export default function Search(){
+export default function Search({searchTerm}){
    return(
-    <h1>hey</h1>
+  <div className="text-white text-3xl">{searchTerm}</div>
    )
 }
