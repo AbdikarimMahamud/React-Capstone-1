@@ -4,7 +4,9 @@ import './App.css'
 import Search from './Components/Search';
 
 function App() {
-  const [searchTerm,setSearchTerm]=React.useState("The office")
+  const [searchTerm,setSearchTerm]=React.useState("")
+  const Base_API_URL="https://api.themoviedb.org/3/"
+  const API_KEY=import.meta.env.VITE_TMDB_API_KEY
 
   return (
 

@@ -13,7 +13,7 @@ export default function Search({searchTerm,setSearchTerm}){
   />
 
 </div>
-  <p>{searchTerm}</p>
+
   </>
   )
 }
