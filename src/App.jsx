@@ -2,6 +2,7 @@
 import React from 'react';
 import './App.css'
 import Search from './Components/Search';
+import MovieCard from './Components/MovieCards';
 
  const Base_API_URL="https://api.themoviedb.org/3/"
   const API_KEY=import.meta.env.VITE_TMDB_API_KEY
@@ -77,7 +78,7 @@ React.useEffect(()=>{
     <ul>
       {movieList.map(movie => (
         <li key={movie.id} className="text-white">
-          {movie.title}
+         <MovieCard key={movie.id} movie={movie}/>
         </li>
       ))}
     </ul>
