@@ -19,18 +19,24 @@ function App() {
 
  
 
-const fetchData=async ()=>{
-  try{
+const fetchData = async () => {
+  try {
     const endpoint = `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
-    const response=await fetch(endpoint,API_OPTIONS)
- console.log(response)
-  }
 
-  catch(error){
-    console.log(`error fetching data:( ${error}`)
-    setErrorMessage(` ${error}`)
+    const response = await fetch(endpoint, API_OPTIONS);
+
+    if (!response.ok) {
+      throw new Error(`HTTP error: ${response.status}`);
+    }
+
+    const data = await response.json();
+    return data;
+
+  } catch (error) {
+    console.log(`Error fetching data: ${error.message}`);
+    setErrorMessage(error.message);
   }
-}
+};
 
 React.useEffect(()=>{
   fetchData()
