@@ -21,14 +21,20 @@ function App() {
 
 const fetchData=async ()=>{
   try{
- console.log("")
+    const endpoint = `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
+    const response=await fetch(endpoint,API_OPTIONS)
+ console.log(response)
   }
 
   catch(error){
-    console.error(`error fetching data:( ${error}`)
-    setErrorMessage(`There was an issue fetching the data from the preferred endpoint,try errorcode ${error}`)
+    console.log(`error fetching data:( ${error}`)
+    setErrorMessage(` ${error}`)
   }
 }
+
+React.useEffect(()=>{
+  fetchData()
+},[])
 
   return (
 
@@ -39,8 +45,12 @@ const fetchData=async ()=>{
         <header>
           <img className='w-[12rem]' src="./hero.webp" alt="" />
           <h1 className='text-[2.2rem] text-center w-[32rem]'>Stream a wide library of <span className='text-gradient'>movies</span> and <span className='text-redd'>tv-shows</span> at <span className='reflex'>your</span> disposal</h1>
+          <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm}/>
         </header>
-        <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm}/>
+        <section className="all-movies">
+           {errorMessage && <p className='text-amber-50 '>Error fetching the data: {errorMessage}</p>}
+        </section>
+       
       </div>
     </main>
     </>

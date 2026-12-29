@@ -9,6 +9,7 @@ export default function Search({searchTerm,setSearchTerm}){
   <input type="text" placeholder="Search for your favourite movies"
  
    onChange={(event)=>setSearchTerm(event.target.value)}
+   
   
   />
 

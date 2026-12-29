@@ -174,11 +174,13 @@
   position: relative;
   width: 70%;
   margin: 0 auto;
+  
+
 }
 
 .search-icon {
   position: absolute;
-  left: 20px;
+ 
   top: 50%;
   transform: translateY(-50%);
   width: 32px;
@@ -188,6 +190,8 @@
 .search input {
   width: 100%;
   box-sizing: border-box;
-  padding: 24px 24px 24px 70px;
+  text-align: center;
+  padding: 18px;
+  text-align: left;
 }
 
