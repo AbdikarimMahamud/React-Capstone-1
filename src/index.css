@@ -18,7 +18,7 @@
 
   --breakpoint-xs: 480px;
 
-  --background-image-hero-pattern: url("/hero-bg.webp");
+  --background-image-hero-pattern: url("/hero-bg.jpeg");
 }
 
 @layer base {

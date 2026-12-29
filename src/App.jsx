@@ -16,10 +16,13 @@ import Search from './Components/Search';
 function App() {
   const [searchTerm,setSearchTerm]=React.useState("")
   const [errorMessage,setErrorMessage]=React.useState(null)
+  const [isLoading,setIsLoading]=React.useState(false)
+  const [movieList,setMovieList]=React.useState([])
 
  
 
 const fetchData = async () => {
+  setIsLoading(true)
   try {
     const endpoint = `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
 
@@ -28,13 +31,25 @@ const fetchData = async () => {
     if (!response.ok) {
       throw new Error(`HTTP error: ${response.status}`);
     }
-
     const data = await response.json();
-    return data;
+     if(data.response===false){
+      setErrorMessage(data.error)
+     }
+    
+     console.log( data);
+     setMovieList(data.results)
 
-  } catch (error) {
+   
+
+  }
+  
+  catch (error) {
     console.log(`Error fetching data: ${error.message}`);
     setErrorMessage(error.message);
+  }
+
+  finally{
+    setIsLoading(false)
   }
 };
 
