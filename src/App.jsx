@@ -6,7 +6,9 @@ function App() {
 
   return (
     <>
-    
+    <main>
+      <div className="pattern"></div>
+    </main>
     </>
   )
 }
