@@ -238,7 +238,7 @@ margin-left: 10px;
 
 }
 
-.movie-card p.title {
+.movie-card .title {
   font-family: "Manrope", sans-serif;
   font-size: 1.15rem;
   font-weight: 700;
@@ -256,7 +256,7 @@ margin-left: 10px;
   transition: color 0.25s ease;
 }
 
-.movie-card:hover p.title {
+.movie-card:hover .title {
   color: #a7f3d0;
 }
 

@@ -64,9 +64,9 @@ React.useEffect(()=>{
     <main>
       <div className="pattern"></div>
       <div className="wrapper">
-        <header>
+        <header className='w-screen'>
           <img className='w-[12rem]' src="./hero.webp" alt="" />
-          <h1 className='text-[2.2rem] text-center w-[32rem]'>Stream a wide library of <span className='text-gradient'>movies</span> and <span className='text-redd'>tv-shows</span> at <span className='reflex'>your</span> disposal</h1>
+          <h1 className='text-[2.2rem] text-center max-w-svw w-[30rem] '>Stream a wide library of <span className='text-gradient'>movies</span> and <span className='text-redd'>tv-shows</span> at <span className='reflex'>your</span> disposal</h1>
           <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm}/>
         </header>
 <section className="all-movies mt-8">
