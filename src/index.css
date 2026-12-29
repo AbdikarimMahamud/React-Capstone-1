@@ -17,7 +17,7 @@
 
   --breakpoint-xs: 480px;
 
-  --background-image-hero-pattern: url("/hero-bg.png");
+  --background-image-hero-pattern: url("/hero-bg.webp");
 }
 
 @layer base {
@@ -147,11 +147,11 @@
 }
 
 @utility text-redd {
-  @apply bg-linear-to-r from-[#FF9A9A] to-[#E50914] bg-clip-text text-transparent;
+  @apply bg-linear-to-r from-[#0690d5] to-[#b0797c] bg-clip-text text-transparent;
 }
 
 @utility reflex{
-  @apply bg-linear-to-t from-[#fff] to-[#bffdbb] bg-clip-text text-transparent
+  @apply bg-linear-to-t from-[lightskyblue] to-[#eeeef3] bg-clip-text text-transparent
 }
 @utility fancy-text {
   -webkit-text-stroke: 5px rgba(206, 206, 251, 0.5);
