@@ -3,10 +3,32 @@ import React from 'react';
 import './App.css'
 import Search from './Components/Search';
 
+ const Base_API_URL="https://api.themoviedb.org/3/"
+  const API_KEY=import.meta.env.VITE_TMDB_API_KEY
+  const API_OPTIONS = {
+  method: "GET",
+  headers: {
+    accept: "application/json",
+    Authorization: `Bearer ${API_KEY}`
+  }
+}
+
 function App() {
   const [searchTerm,setSearchTerm]=React.useState("")
-  const Base_API_URL="https://api.themoviedb.org/3/"
-  const API_KEY=import.meta.env.VITE_TMDB_API_KEY
+  const [errorMessage,setErrorMessage]=React.useState(null)
+
+ 
+
+const fetchData=async ()=>{
+  try{
+ console.log("")
+  }
+
+  catch(error){
+    console.error(`error fetching data:( ${error}`)
+    setErrorMessage(`There was an issue fetching the data from the preferred endpoint,try errorcode ${error}`)
+  }
+}
 
   return (
 
