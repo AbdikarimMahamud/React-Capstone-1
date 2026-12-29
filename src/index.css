@@ -194,4 +194,46 @@
   padding: 18px;
   text-align: left;
 }
+.loading{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.track{
+  background: white;
+  width:300px;
+  background:transparent;
+  border: 1px solid #fff;
+  height:20px;
+margin-left: 10px;
+ 
+  border-radius:20px;
+}
+
+.thumb{
+  width:100%;
+  background:red;
+  height:100%;
+  display:flex;
+  border-radius: 20px;
+  animation: on-boarding 2s ease-in infinite;
+}
+
+@keyframes on-boarding{
+0%{
+  width:0%;
+}
+
+25%{
+  width:25%;
+}
+50%{
+  width:50%;
+}
+
+100%{
+  width:100%;
+}
+
+}
 
