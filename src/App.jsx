@@ -26,7 +26,7 @@ const fetchData = async (query='') => {
   setIsLoading(true)
   try {
     const endpoint = query
-  ? `${Base_API_URL}/search/movie?query=${query}`
+  ? `${Base_API_URL}/search/movie?query=${encodeURIComponent(query)}`
   : `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
 
     const response = await fetch(endpoint, API_OPTIONS);
@@ -57,8 +57,8 @@ const fetchData = async (query='') => {
 };
 
 React.useEffect(()=>{
-  fetchData()
-},[])
+  fetchData(searchTerm)
+},[searchTerm])
 
   return (
 
