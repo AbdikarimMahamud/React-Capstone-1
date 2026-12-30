@@ -20,6 +20,7 @@ function App() {
   const [errorMessage,setErrorMessage]=React.useState(null)
   const [isLoading,setIsLoading]=React.useState(false)
   const [movieList,setMovieList]=React.useState([])
+  const [debouncedSearchTerm,setDebouncedSearchTerm]=React.useState('')
 
  
 
