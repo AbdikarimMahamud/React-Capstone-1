@@ -22,6 +22,10 @@ function App() {
   const [movieList,setMovieList]=React.useState([])
   const [debouncedSearchTerm,setDebouncedSearchTerm]=React.useState('')
 
+  useDebounce(()=>
+      setDebouncedSearchTerm(searchTerm),600,
+  [searchTerm])
+
  
 
 const fetchData = async (query='') => {
@@ -59,8 +63,8 @@ const fetchData = async (query='') => {
 };
 
 React.useEffect(()=>{
-  fetchData(searchTerm)
-},[searchTerm])
+  fetchData(debouncedSearchTerm)
+},[debouncedSearchTerm])
 
   return (
 
