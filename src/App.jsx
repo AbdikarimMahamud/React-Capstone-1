@@ -22,10 +22,12 @@ function App() {
 
  
 
-const fetchData = async () => {
+const fetchData = async (query='') => {
   setIsLoading(true)
   try {
-    const endpoint = `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
+    const endpoint = query
+  ? `${Base_API_URL}/search/movie?query=${query}`
+  : `${Base_API_URL}/discover/movie?sort_by=popularity.desc`;
 
     const response = await fetch(endpoint, API_OPTIONS);
 
