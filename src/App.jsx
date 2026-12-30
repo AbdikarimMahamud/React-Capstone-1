@@ -3,6 +3,7 @@ import React from 'react';
 import './App.css'
 import Search from './Components/Search';
 import MovieCard from './Components/MovieCards';
+import { useDebounce } from 'react-use';
 
  const Base_API_URL="https://api.themoviedb.org/3/"
   const API_KEY=import.meta.env.VITE_TMDB_API_KEY
