@@ -6,7 +6,7 @@ import Search from './Components/Search';
 import MovieCard from './Components/MovieCards';
 import { useDebounce } from 'react-use';
 import { Link,Routes,Route } from 'react-router';
-import logIds from './appwrite';
+import updateSearch from './appwrite';
 
  const Base_API_URL="https://api.themoviedb.org/3/"
   const API_KEY=import.meta.env.VITE_TMDB_API_KEY
@@ -51,7 +51,7 @@ const fetchData = async (query='') => {
      console.log( data);
      setMovieList(data.results)
 
-   logIds()
+    updateSearch()
 
   }
   
