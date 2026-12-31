@@ -1,9 +1,11 @@
 
 import React from 'react';
 import './App.css'
+
 import Search from './Components/Search';
 import MovieCard from './Components/MovieCards';
 import { useDebounce } from 'react-use';
+import { Link,Routes,Route } from 'react-router';
 
  const Base_API_URL="https://api.themoviedb.org/3/"
   const API_KEY=import.meta.env.VITE_TMDB_API_KEY
@@ -73,7 +75,9 @@ React.useEffect(()=>{
       <div className="pattern"></div>
       <div className="wrapper">
         <header className='w-screen'>
-          <img className='w-[12rem]' src="./hero.webp" alt="" />
+               <Link to="/">
+  <img className="w-[12rem]" src="/hero.webp" alt="Streamify" />
+</Link>
           <h1 className='text-[2.2rem] text-center max-w-svw w-[30rem] '>Stream a wide library of <span className='text-gradient'>movies</span> and <span className='text-redd'>tv-shows</span> at <span className='reflex'>your</span> disposal</h1>
           <Search searchTerm={searchTerm} setSearchTerm={setSearchTerm}/>
         </header>
